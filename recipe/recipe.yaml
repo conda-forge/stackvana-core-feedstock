@@ -25,7 +25,7 @@ recipe:
 
 source:
   url: https://eups.lsst.cloud/stack/src/tags/${{ dm_tag }}.list
-  sha256: 844557664dc723cb180aeed6f50d2f13ae9428ea93538c47a522628a0ed6b82c
+  sha256: 2304220c99f7113b8b244233ff0056cb970edd6c5f1475ef9bb780c94e354ccb
 
 build:
   skip:
