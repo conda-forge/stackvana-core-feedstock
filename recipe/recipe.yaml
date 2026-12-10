@@ -10,7 +10,7 @@
 #
 context:
   name: stackvana-core
-  version: "0.2026.49"
+  version: "0.2026.50"
   raw_major_version: '${{ (version | split("."))[0] }}'
   raw_minor_version: '${{ (version | split("."))[1] }}'
   raw_patch_version: '${{ (version | split("."))[2] }}'
@@ -25,7 +25,7 @@ recipe:
 
 source:
   url: https://eups.lsst.cloud/stack/src/tags/${{ dm_tag }}.list
-  sha256: e905d271cd8097ee50524300e28c4ae4f19a4a233acb7b9ace751cad1d5da9a6
+  sha256: dcdf684c4980feae22c288e3e59c40e8e819f8793e39f675edc4bdb446ad6216
 
 build:
   skip:
